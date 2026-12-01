@@ -13,6 +13,8 @@
 
 A lightweight utility for Windows 10 and 11 that displays real-time network activity in the System Tray. Hovering over the application icon displays a compact panel showing download and upload speeds, along with total data transferred during the current session.
 
+<div align="left">
+
 ## Features
 
 - Displays network activity in the System Tray using an Android-style Wi-Fi icon
