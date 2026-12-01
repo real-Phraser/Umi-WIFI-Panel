@@ -1,3 +1,14 @@
+<div align="left">
+
+[ فارسی](README-FA.md)
+
+</div>
+
+
+<div align="center">
+
+<img src="docs/logo.png" width="96" alt="UWP LOGO"/>
+
 # Umi WIFI Panel
 
 A lightweight utility for Windows 10 and 11 that displays real-time network activity in the System Tray. Hovering over the application icon displays a compact panel showing download and upload speeds, along with total data transferred during the current session.
