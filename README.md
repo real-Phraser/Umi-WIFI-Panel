@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="docs/logo.png" width="96" alt="UWP LOGO.PNG"/>
+<img src="docs/logo.png" width="96" alt="main/UWP LOGO.png"/>
 
 # Umi WIFI Panel
 
