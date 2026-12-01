@@ -1,6 +1,6 @@
 <div align="left">
 
-[ فارسی](README-FA.md)
+[ فارسی](README-FA.MD)
 
 </div>
 
