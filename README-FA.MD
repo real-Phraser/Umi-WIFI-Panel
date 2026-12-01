@@ -1,6 +1,19 @@
+<div align="left">
+
+[English](README.md)
+
+</div>
+
+<div align="center">
+
+<img src="UWP LOGO.png" width="96" alt="UWP LOGO.png"/>
+
 # Umi WIFI Panel
 
 یک ابزار سبک برای ویندوز ۱۰ و ۱۱ جهت نمایش فعالیت لحظه‌ای شبکه در System Tray. با قرارگرفتن نشانگر روی آیکون برنامه، پنل کوچکی شامل سرعت دانلود و آپلود و حجم کل تبادل‌شده در نشست فعلی نمایش داده می‌شود.
+
+---
+<div align="right">
 
 ## امکانات
 
