@@ -11,7 +11,13 @@
 
 # Umi WIFI Panel
 
+[![Windows](https://img.shields.io/badge/Windows-0078d4?style-logo=gitpod)](https://gitpod.io/#https://github.com/amnezia-vpn/amnezia-client)
+
+---
+
 A lightweight utility for Windows 10 and 11 that displays real-time network activity in the System Tray. Hovering over the application icon displays a compact panel showing download and upload speeds, along with total data transferred during the current session.
+
+---
 
 <div align="left">
 
