@@ -8,7 +8,7 @@
 
 <img src="UWP LOGO.png" width="96" alt="UWP LOGO.png"/>
 
-# Umi WIFI Panel
+# Umi WIFI Panel    [![Windows](https://img.shields.io/badge/Windows-0078d4?style-logo=gitpod)](https://gitpod.io/#https://github.com/amnezia-vpn/amnezia-client)
 
 یک ابزار سبک برای ویندوز ۱۰ و ۱۱ جهت نمایش فعالیت لحظه‌ای شبکه در System Tray. با قرارگرفتن نشانگر روی آیکون برنامه، پنل کوچکی شامل سرعت دانلود و آپلود و حجم کل تبادل‌شده در نشست فعلی نمایش داده می‌شود.
 
